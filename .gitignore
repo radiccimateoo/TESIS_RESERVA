@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.npmrc
+package-lock.json
+.vscode/
+.DS_Store
